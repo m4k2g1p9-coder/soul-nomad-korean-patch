@@ -8,7 +8,7 @@ Soul Nomad & the World Eaters 비공식 한글패치입니다.
 
 ## 받기
 
-[Soul-Nomad-Korean-Patch-v1.00.zip](https://github.com/m4k2g1p9-coder/soul-nomad-korean-patch/releases/download/v1.00/Soul-Nomad-Korean-Patch-v1.00.zip) (69.6MB). [Releases](https://github.com/m4k2g1p9-coder/soul-nomad-korean-patch/releases)에서도 받을 수 있습니다.
+[Soul-Nomad-Korean-Patch-v1.00.zip](https://github.com/m4k2g1p9-coder/soul-nomad-korean-patch/releases/download/v1.00/Soul-Nomad-Korean-Patch-v1.00.zip) (48.4MB). [Releases](https://github.com/m4k2g1p9-coder/soul-nomad-korean-patch/releases)에서도 받을 수 있습니다.
 
 ## 설치
 
@@ -27,6 +27,7 @@ Soul Nomad & the World Eaters 비공식 한글패치입니다.
 
 ## 알려진 제한
 
+- 2027년 1월 1일 오전에 받은 이전 v1.00이 설치돼 있으면 이 판이 바로 설치되지 않습니다. 이전 판의 원상복구.cmd를 먼저 실행한 뒤 이 판을 설치하세요.
 - 이름 입력 글자판에는 자주 쓰는 음절만 있습니다.
 - 제작진 명단, 다른 게임 홍보 영상, 나침반 방위 글자, 상점 배경 벽보와 장식용 간판 글자, 키보드·패드 단추 이름과 타이틀 로고는 원본 그대로입니다.
 - 게임을 처음부터 끝까지 플레이하며 확인하지는 못했습니다. 글자가 깨지거나 잘린 화면, 어색한 번역이 있으면 Issues로 알려 주세요.
